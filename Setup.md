@@ -3,4 +3,3 @@
 1. [Preparation and maintenance of the bucket](https://github.com/dattalab/kinect2-nidaq/wiki/Setup:-moseq2-bucket)
 1. [PC requirements for acquisition software](https://github.com/dattalab/kinect2-nidaq/wiki/Setup:-system-requirements)
 1. [Installing the acquisition software](https://github.com/dattalab/kinect2-nidaq/wiki/Setup:-acquisition-software)
-1. [Installing the MoSeq2 pipeline](https://github.com/dattalab/kinect2-nidaq/wiki/Setup:-moseq2-pipeline)
