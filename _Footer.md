@@ -1,0 +1,1 @@
+**MoSeq2 Wiki** | [Home](https://github.com/dattalab/kinect2-nidaq/wiki/) | [Setup](https://github.com/dattalab/kinect2-nidaq/wiki/Setup) | [Acquisition](https://github.com/dattalab/moseq2-app/wiki/Acquisition)
