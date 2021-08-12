@@ -38,7 +38,7 @@ First, make two of these with 19.5" beams:
 
 ![](https://github.com/dattalab/moseq2-docs/blob/master/media/images/cage/top_bracket_beams.JPG)
 
-Then, slide four inside corner brackets into those beams (these tighten with an 1/8" hex wrench):
+Then, slide four inside corner brackets into those beams (these tighten with a 1/8" hex wrench):
 
 ![](https://github.com/dattalab/moseq2-docs/blob/master/media/images/cage/inside_corner_bracket_install.JPG)
 
