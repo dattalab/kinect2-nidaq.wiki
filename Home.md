@@ -1,4 +1,4 @@
-Welcome to the kinect2-nidaq wiki!
+Welcome to the **kinect2-nidaq** wiki!
 
 # [[https://github.com/dattalab/moseq2-docs/blob/master/media/images/logos/moseq.png]] MoSeq2
 
