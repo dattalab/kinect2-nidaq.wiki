@@ -12,7 +12,7 @@ Note that the documentation reflects the latest release versions of the codebase
 
 **Kinect2 Acquisition**
 - [System requirements](https://github.com/dattalab/kinect2-nidaq/wiki/Acquisition-System-Requirements)
-- [Acquisition software - Kinect v2](https://github.com/dattalab/kinect2-nidaq/wiki/Setup:-acquisition-software)
+- [Acquisition software - Kinect v2](https://github.com/dattalab/kinect2-nidaq/wiki/Acquisition-software---Kinect-v2)
 - [Acquiring data - Kinect v2](https://github.com/dattalab/kinect2-nidaq/wiki/Acquisition)
 - [Troubleshooting](https://github.com/dattalab/kinect2-nidaq/wiki/Troubleshooting)
 
