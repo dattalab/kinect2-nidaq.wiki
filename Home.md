@@ -1,6 +1,5 @@
+# [[https://github.com/dattalab/moseq2-docs/blob/master/media/images/logos/moseq.png]] MoSeq2 Kinect2 Wiki
 Welcome to the **kinect2-nidaq** wiki!
-
-# [[https://github.com/dattalab/moseq2-docs/blob/master/media/images/logos/moseq.png]] MoSeq2
 
 This wiki contains documentation for setting up software and acquiring data for MoSeq2 using Kinect2.
 
@@ -17,8 +16,7 @@ Note that the documentation reflects the latest release versions of the codebase
 - [Acquiring data - Kinect v2](https://github.com/dattalab/kinect2-nidaq/wiki/Acquisition)
 - [Troubleshooting](https://github.com/dattalab/kinect2-nidaq/wiki/Troubleshooting)
 
-You can find more information about MoSeq Analysis pipeline in **[Moseq2-app Wiki](https://github.com/dattalab/moseq2-app/wiki)**
-
+You can find more information about MoSeq Analysis pipeline in **[moseq2-app Wiki](https://github.com/dattalab/moseq2-app/wiki)**
 
 Released 11/30/2020.
 Updated 08/28/2021.
