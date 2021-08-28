@@ -3,4 +3,4 @@
 * **[Acquisition software - Kinect v2](https://github.com/dattalab/kinect2-nidaq/wiki/Setup:-acquisition-software)**
 * **[Acquiring data - Kinect v2](https://github.com/dattalab/kinect2-nidaq/wiki/Acquisition)**
 * **[Troubleshooting](https://github.com/dattalab/kinect2-nidaq/wiki/Troubleshooting)**
-* **[MoSeq App Wiki](https://github.com/dattalab/moseq2-app/wiki)**
+* **[moseq2-app Wiki](https://github.com/dattalab/moseq2-app/wiki)**
