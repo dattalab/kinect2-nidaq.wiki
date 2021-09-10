@@ -1,4 +1,4 @@
-# [[https://github.com/dattalab/moseq2-docs/blob/master/media/images/logos/moseq.png]] MoSeq2 Kinect2 Wiki
+# ![Moseq Logo](https://drive.google.com/uc?export=view&id=1kHdmkBx_XlueTJocREDx4YeHGrjfYKJv) MoSeq2 Kinect2 Wiki
 Welcome to the **kinect2-nidaq** wiki!
 
 This wiki contains documentation for setting up software and acquiring data for MoSeq2 using Kinect2.
