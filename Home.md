@@ -1,6 +1,6 @@
 # MoSeq2 Kinect2 Wiki
 <p align="center">
-  <img src="https://github.com/dattalab/moseq2-docs/blob/master/media/images/logos/Main%20Logo.png" />
+  <img src="https://drive.google.com/uc?export=view&id=1oc0_0mlN0VTZEPMQTg_hnYAC87Lb58MI" />
 </p>
 
 Welcome to the **kinect2-nidaq** wiki!
